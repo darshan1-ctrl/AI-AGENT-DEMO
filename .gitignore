@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Log files
+*.log
+logs/
+
+# Generated output artifacts (uncomment if you prefer not to track generated plans)
+# outputs/*
+# !outputs/.gitkeep
